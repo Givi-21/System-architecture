@@ -26,11 +26,11 @@ run command line as shown below to see available containers:
 $ python3 manage.py list
 
 traefik_proxy_server
-    |__Running: False
+    |__Running: True
     |__/home/user/Documents/Projects/Docker/web_app/docker-compose.yml
 
 web_server
-    |__Running: False
+    |__Running: True
     |__/home/user/Documents/Projects/Docker/web_app/docker-compose.yml
 ```
 
@@ -42,7 +42,7 @@ You can proceed with corresponding operations as shown below.
 | ------------    | ------------------------------------------------------------ | 
 | `version`       |   Get current version of the program.   					           |
 | `start_all`     |   Run all containers sequentially.      					           |
-| `list`          |   List all available containers.        			               |
+| `list`          |   List only running containers by default, if no **all** subcommand was specified.        			               |
 | `stop`          |   Stop a container. 				      					                 |
 | `rm`            |   Remove a container.				      					                 |
 | `rm_all`        |   Remove all containers.			      					      	       |
@@ -51,4 +51,4 @@ You can proceed with corresponding operations as shown below.
 | `status`        |   Check the status of a container.      					           |
 | `info`          |   Display essential information about a container, including [State, Network, Platform, Mounts] |                         |
 
-> Current version of the script is v1.3
+> Current version of the script is v1.5
