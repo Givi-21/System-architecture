@@ -1,0 +1,5 @@
+{
+    "Linux": "/opt/docker-desktop/bin/com.docker.backend", 
+    "Darwin": "/Applications/Docker.app", 
+    "Windows": "C:\\Users\\user\\AppData\\Local\\Programs\\DockerDesktop\\Docker Desktop.exe"
+} 
