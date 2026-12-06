@@ -25,7 +25,7 @@ run command line as shown below to see available containers:
 > For running the script you need to create virtual environment for python to install Psutil library.
 > After creating it run: pip install psutil. 
 ```shell
-$ python3 manage.py list
+$ python3 mc.py list
 
 traefik_proxy_server
     |__Running: True
