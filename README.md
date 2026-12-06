@@ -40,6 +40,7 @@ web_server
 > make sure that the path to docker-desktop is correct. If not, change the path to docker-desktop in system_exec_paths.json based on your operating system. 
 
 You can proceed with corresponding operations as shown below.
+
 > Running one container causes to run all two of them as they are dependent upon each other.
 > See the docker-compose.yml file for more information.
 
