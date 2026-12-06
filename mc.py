@@ -376,7 +376,7 @@ def run_base_process(containers, cli_exec_path, desktop_exec_path):
 
         # Wait a bit just in case before checking again
         time.sleep(0.5)
-
+    return
 
 def main(args):
     cli_exec_path = shutil.which("docker")
