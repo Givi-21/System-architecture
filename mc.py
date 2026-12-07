@@ -399,7 +399,7 @@ def main(args):
         "desktop_exec_path": desktop_exec_path,
     }
 
-    # Each subcommand releated to it's corresponding funciton
+    # Each subcommand releated to it's corresponding function
     functions = {
         "status":    check_status,
         "start_all": run_all_containers,
